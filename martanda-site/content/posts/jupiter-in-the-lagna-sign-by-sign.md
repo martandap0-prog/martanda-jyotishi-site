@@ -455,6 +455,21 @@ On the 12th lord: *vyayeśe lagnage jāto vyaya-śīlo bhavet* (24.133), "a spen
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/01-martin-luther-king-jr.png" alt="Martin Luther King Jr.: Jupiter in Aries in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
 
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Aries (Meṣa) | 20°56′ | Bharaṇī 3 | 1 |
+| Sun (Sūrya) | Capricorn (Makara) | 2°16′ | Uttara Āṣāḍhā 2 | 10 |
+| Moon (Candra) | Aquarius (Kumbha) | 26°43′ | Pūrva Bhādrapadā 3 | 11 |
+| Mars (Maṅgala) | Taurus (Vṛṣabha) | 29°02′ R | Mṛgaśirā 2 | 2 |
+| Mercury (Budha) | Capricorn (Makara) | 18°53′ | Śravaṇa 3 | 10 |
+| **Jupiter (Guru)** | Aries (Meṣa) | 8°18′ | Aśvinī 3 | 1 |
+| Venus (Śukra) | Aquarius (Kumbha) | 17°41′ | Śatabhiṣā 4 | 11 |
+| Saturn (Śani) | Sagittarius (Dhanu) | 2°29′ | Mūla 1 | 9 |
+| Rāhu | Taurus (Vṛṣabha) | 5°46′ | Kṛttikā 3 | 2 |
+| Ketu | Scorpio (Vṛścika) | 5°46′ | Anurādhā 1 | 8 |
+
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aries 8°18′, Aśvinī | Friend's sign | Mars in Taurus, 2nd from Jupiter: great friend | 55.8 | 12.6° | Kumāra (youth) | Gemini (enemy's sign) |
@@ -502,6 +517,21 @@ Jupiter is the 9th lord in the Lagna, a clergyman's placement in a clergyman's s
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/02-greta-garbo.png" alt="Greta Garbo: Jupiter in Taurus in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
 
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Taurus (Vṛṣabha) | 12°47′ | Rohiṇī 1 | 1 |
+| Sun (Sūrya) | Virgo (Kanyā) | 2°36′ | Uttara Phalgunī 2 | 5 |
+| Moon (Candra) | Aries (Meṣa) | 27°26′ | Kṛttikā 1 | 12 |
+| Mars (Maṅgala) | Scorpio (Vṛścika) | 24°27′ | Jyeṣṭhā 3 | 7 |
+| Mercury (Budha) | Leo (Siṃha) | 15°22′ | Pūrva Phalgunī 1 | 4 |
+| **Jupiter (Guru)** | Taurus (Vṛṣabha) | 13°53′ | Rohiṇī 2 | 1 |
+| Venus (Śukra) | Cancer (Karka) | 27°23′ | Āśleṣā 4 | 3 |
+| Saturn (Śani) | Aquarius (Kumbha) | 5°06′ R | Dhaniṣṭhā 4 | 10 |
+| Rāhu | Leo (Siṃha) | 7°25′ | Maghā 3 | 4 |
+| Ketu | Aquarius (Kumbha) | 7°25′ | Śatabhiṣā 1 | 10 |
+
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taurus 13°53′, Rohiṇī | Enemy's sign | Venus in Cancer, 3rd from Jupiter: neutral | 59.6 | 1.1° | Yuvā (adult) | Taurus: **vargottama** |
@@ -541,6 +571,21 @@ On the 7th lord in the Lagna: *dāreśe lagnage jātaḥ paradāreṣu lampaṭa
 **Example: Hannah Arendt.** 14 October 1906, 21:15 MET, Hannover (Rodden AA).
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/03-hannah-arendt.png" alt="Hannah Arendt: Jupiter in Gemini in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Gemini (Mithuna) | 16°20′ | Ārdrā 3 | 1 |
+| Sun (Sūrya) | Virgo (Kanyā) | 28°01′ | Citrā 2 | 4 |
+| Moon (Candra) | Leo (Siṃha) | 17°02′ | Pūrva Phalgunī 2 | 3 |
+| Mars (Maṅgala) | Leo (Siṃha) | 27°49′ | Uttara Phalgunī 1 | 3 |
+| Mercury (Budha) | Libra (Tulā) | 11°52′ | Svātī 2 | 5 |
+| **Jupiter (Guru)** | Gemini (Mithuna) | 18°08′ | Ārdrā 4 | 1 |
+| Venus (Śukra) | Scorpio (Vṛścika) | 11°33′ | Anurādhā 3 | 6 |
+| Saturn (Śani) | Aquarius (Kumbha) | 16°27′ R | Śatabhiṣā 3 | 9 |
+| Rāhu | Cancer (Karka) | 16°32′ | Puṣya 4 | 2 |
+| Ketu | Capricorn (Makara) | 16°32′ | Śravaṇa 2 | 8 |
 
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -584,6 +629,21 @@ Suryanarain Rao, commenting on Sarvārtha Cintāmaṇi, contrasts the two extrem
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/04-sri-aurobindo.png" alt="Sri Aurobindo: Jupiter in Cancer in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
 
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Cancer (Karka) | 28°30′ | Āśleṣā 4 | 1 |
+| Sun (Sūrya) | Leo (Siṃha) | 0°19′ | Maghā 1 | 2 |
+| Moon (Candra) | Sagittarius (Dhanu) | 5°50′ | Mūla 2 | 6 |
+| Mars (Maṅgala) | Cancer (Karka) | 5°23′ | Puṣya 1 | 1 |
+| Mercury (Budha) | Leo (Siṃha) | 23°30′ | Pūrva Phalgunī 4 | 2 |
+| **Jupiter (Guru)** | Cancer (Karka) | 21°35′ | Āśleṣā 2 | 1 |
+| Venus (Śukra) | Leo (Siṃha) | 8°32′ | Maghā 3 | 2 |
+| Saturn (Śani) | Sagittarius (Dhanu) | 23°29′ R | Pūrva Āṣāḍhā 4 | 6 |
+| Rāhu | Taurus (Vṛṣabha) | 17°42′ | Rohiṇī 3 | 11 |
+| Ketu | Scorpio (Vṛścika) | 17°42′ | Jyeṣṭhā 1 | 5 |
+
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Cancer 21°35′, Āśleṣā | **Exalted** | — | 57.7 | 6.9° | Kumāra (youth) | Capricorn: **debilitated** |
@@ -614,6 +674,21 @@ Santhanam's caution under Sārāvalī 27.7–8 applies exactly: at 21°35′ Jup
 **Example: Rajiv Gandhi.** 20 August 1944, 06:34 local mean time, Bombay (Rodden AA).
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/05-rajiv-gandhi.png" alt="Rajiv Gandhi: Jupiter in Leo in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Leo (Siṃha) | 14°59′ | Pūrva Phalgunī 1 | 1 |
+| Sun (Sūrya) | Leo (Siṃha) | 3°49′ | Maghā 2 | 1 |
+| Moon (Candra) | Leo (Siṃha) | 17°10′ | Pūrva Phalgunī 2 | 1 |
+| Mars (Maṅgala) | Virgo (Kanyā) | 1°11′ | Uttara Phalgunī 2 | 2 |
+| Mercury (Budha) | Leo (Siṃha) | 28°34′ | Uttara Phalgunī 1 | 1 |
+| **Jupiter (Guru)** | Leo (Siṃha) | 12°12′ | Maghā 4 | 1 |
+| Venus (Śukra) | Leo (Siṃha) | 18°39′ | Pūrva Phalgunī 2 | 1 |
+| Saturn (Śani) | Gemini (Mithuna) | 14°13′ | Ārdrā 3 | 11 |
+| Rāhu | Cancer (Karka) | 4°24′ | Puṣya 1 | 12 |
+| Ketu | Capricorn (Makara) | 4°24′ | Uttara Āṣāḍhā 3 | 6 |
 
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -655,6 +730,21 @@ The 7th lord in the Lagna (24.73) is as in Gemini above.
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/06-shirley-maclaine.png" alt="Shirley MacLaine: Jupiter in Virgo in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
 
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Virgo (Kanyā) | 6°13′ | Uttara Phalgunī 3 | 1 |
+| Sun (Sūrya) | Aries (Meṣa) | 11°02′ | Aśvinī 4 | 8 |
+| Moon (Candra) | Leo (Siṃha) | 14°01′ | Pūrva Phalgunī 1 | 12 |
+| Mars (Maṅgala) | Aries (Meṣa) | 8°43′ | Aśvinī 3 | 8 |
+| Mercury (Budha) | Pisces (Mīna) | 22°29′ | Revatī 2 | 7 |
+| **Jupiter (Guru)** | Virgo (Kanyā) | 23°22′ R | Citrā 1 | 1 |
+| Venus (Śukra) | Aquarius (Kumbha) | 24°58′ | Pūrva Bhādrapadā 2 | 6 |
+| Saturn (Śani) | Aquarius (Kumbha) | 3°38′ | Dhaniṣṭhā 4 | 6 |
+| Rāhu | Capricorn (Makara) | 23°10′ | Śravaṇa 4 | 5 |
+| Ketu | Cancer (Karka) | 23°10′ | Āśleṣā 2 | 11 |
+
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Virgo 23°22′ **R**, Citrā | Enemy's sign | Mercury in Pisces, 7th from Jupiter: great enemy | 54.3 | 17.1° | Kumāra (youth) | Leo (friend's sign) |
@@ -683,6 +773,21 @@ Jupiter is far from the rising degree (17°) and in an enemy's sign, two reasons
 **Example: Padre Pio (Pio of Pietrelcina).** 25 May 1887, 17:00 local standard time (Rome meridian), Pietrelcina, Italy (Rodden AA).
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/07-padre-pio.png" alt="Padre Pio: Jupiter in Libra in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Libra (Tulā) | 17°10′ | Svātī 4 | 1 |
+| Sun (Sūrya) | Taurus (Vṛṣabha) | 11°48′ | Rohiṇī 1 | 8 |
+| Moon (Candra) | Gemini (Mithuna) | 14°15′ | Ārdrā 3 | 9 |
+| Mars (Maṅgala) | Taurus (Vṛṣabha) | 4°30′ | Kṛttikā 3 | 8 |
+| Mercury (Budha) | Taurus (Vṛṣabha) | 9°26′ | Kṛttikā 4 | 8 |
+| **Jupiter (Guru)** | Libra (Tulā) | 4°53′ R | Citrā 4 | 1 |
+| Venus (Śukra) | Gemini (Mithuna) | 21°41′ | Punarvasu 1 | 9 |
+| Saturn (Śani) | Gemini (Mithuna) | 27°14′ | Punarvasu 3 | 9 |
+| Rāhu | Cancer (Karka) | 29°47′ | Āśleṣā 4 | 10 |
+| Ketu | Capricorn (Makara) | 29°47′ | Dhaniṣṭhā 2 | 4 |
 
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -724,6 +829,21 @@ The 5th lord in the Lagna (24.49): "learned, happy with children ..."
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/08-hans-christian-andersen.png" alt="Hans Christian Andersen: Jupiter in Scorpio in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
 
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Scorpio (Vṛścika) | 26°58′ | Jyeṣṭhā 4 | 1 |
+| Sun (Sūrya) | Pisces (Mīna) | 20°41′ | Revatī 2 | 5 |
+| Moon (Candra) | Aries (Meṣa) | 18°09′ | Bharaṇī 2 | 6 |
+| Mars (Maṅgala) | Cancer (Karka) | 11°17′ | Puṣya 3 | 9 |
+| Mercury (Budha) | Pisces (Mīna) | 22°03′ | Revatī 2 | 5 |
+| **Jupiter (Guru)** | Scorpio (Vṛścika) | 15°01′ R | Anurādhā 4 | 1 |
+| Venus (Śukra) | Pisces (Mīna) | 6°05′ | Uttara Bhādrapadā 1 | 5 |
+| Saturn (Śani) | Virgo (Kanyā) | 21°45′ R | Hasta 4 | 11 |
+| Rāhu | Capricorn (Makara) | 0°44′ | Uttara Āṣāḍhā 2 | 3 |
+| Ketu | Cancer (Karka) | 0°44′ | Punarvasu 4 | 9 |
+
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Scorpio 15°01′ **R**, Anurādhā | Friend's sign | Mars in Cancer, 9th from Jupiter: neutral | 56.0 | 11.9° | Yuvā (adult) | Scorpio: **vargottama** |
@@ -763,6 +883,21 @@ The 4th lord in the Lagna (24.37): "adorned with learning and good qualities ...
 **Example: Malcolm X.** 19 May 1925, 22:25 CST, Omaha, Nebraska (Rodden AA).
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/09-malcolm-x.png" alt="Malcolm X: Jupiter in Sagittarius in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Sagittarius (Dhanu) | 12°06′ | Mūla 4 | 1 |
+| Sun (Sūrya) | Taurus (Vṛṣabha) | 5°49′ | Kṛttikā 3 | 6 |
+| Moon (Candra) | Aries (Meṣa) | 7°02′ | Aśvinī 3 | 5 |
+| Mars (Maṅgala) | Gemini (Mithuna) | 13°41′ | Ārdrā 3 | 7 |
+| Mercury (Budha) | Aries (Meṣa) | 10°32′ | Aśvinī 4 | 5 |
+| **Jupiter (Guru)** | Sagittarius (Dhanu) | 29°33′ R | Uttara Āṣāḍhā 1 | 1 |
+| Venus (Śukra) | Taurus (Vṛṣabha) | 12°44′ | Rohiṇī 1 | 6 |
+| Saturn (Śani) | Libra (Tulā) | 16°51′ R | Svātī 4 | 11 |
+| Rāhu | Cancer (Karka) | 14°30′ | Puṣya 4 | 8 |
+| Ketu | Capricorn (Makara) | 14°30′ | Śravaṇa 2 | 2 |
 
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -804,6 +939,21 @@ Suryanarain Rao's note quoted under Cancer above gives the plain verdict on Jupi
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/10-barack-obama.png" alt="Barack Obama: Jupiter in Capricorn in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
 
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Capricorn (Makara) | 24°43′ | Dhaniṣṭhā 1 | 1 |
+| Sun (Sūrya) | Cancer (Karka) | 19°13′ | Āśleṣā 1 | 7 |
+| Moon (Candra) | Taurus (Vṛṣabha) | 10°02′ | Rohiṇī 1 | 5 |
+| Mars (Maṅgala) | Leo (Siṃha) | 29°15′ | Uttara Phalgunī 1 | 8 |
+| Mercury (Budha) | Cancer (Karka) | 9°00′ | Puṣya 2 | 7 |
+| **Jupiter (Guru)** | Capricorn (Makara) | 7°32′ R | Uttara Āṣāḍhā 4 | 1 |
+| Venus (Śukra) | Gemini (Mithuna) | 8°28′ | Ārdrā 1 | 6 |
+| Saturn (Śani) | Capricorn (Makara) | 2°00′ R | Uttara Āṣāḍhā 2 | 1 |
+| Rāhu | Leo (Siṃha) | 3°58′ | Maghā 2 | 8 |
+| Ketu | Aquarius (Kumbha) | 3°58′ | Dhaniṣṭhā 4 | 2 |
+
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Capricorn 7°32′ **R**, Uttarāṣāḍhā | **Debilitated** (2.5° from the deepest point) | — | 54.3 | 17.2° | Vṛddha (old) | Pisces: **own sign** |
@@ -839,6 +989,21 @@ Obama, a constitutional-law lecturer who became President of the United States, 
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/11-pope-benedict-xvi.png" alt="Pope Benedict XVI: Jupiter in Aquarius in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
 
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Aquarius (Kumbha) | 26°21′ | Pūrva Bhādrapadā 2 | 1 |
+| Sun (Sūrya) | Aries (Meṣa) | 2°18′ | Aśvinī 1 | 3 |
+| Moon (Candra) | Virgo (Kanyā) | 21°12′ | Hasta 4 | 8 |
+| Mars (Maṅgala) | Gemini (Mithuna) | 6°37′ | Mṛgaśirā 4 | 5 |
+| Mercury (Budha) | Pisces (Mīna) | 5°25′ | Uttara Bhādrapadā 1 | 2 |
+| **Jupiter (Guru)** | Aquarius (Kumbha) | 27°43′ | Pūrva Bhādrapadā 3 | 1 |
+| Venus (Śukra) | Taurus (Vṛṣabha) | 6°21′ | Kṛttikā 3 | 4 |
+| Saturn (Śani) | Scorpio (Vṛścika) | 14°08′ R | Anurādhā 4 | 10 |
+| Rāhu | Gemini (Mithuna) | 7°18′ | Ārdrā 1 | 5 |
+| Ketu | Sagittarius (Dhanu) | 7°18′ | Mūla 3 | 11 |
+
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aquarius 27°43′, Pūrva Bhādrapadā | Neutral sign | Saturn in Scorpio, 10th from Jupiter: friend | 59.5 | 1.4° | **Mṛta (dead)** | Gemini (enemy's sign) |
@@ -867,6 +1032,21 @@ Jupiter is within 1.4° of the rising degree, with near-full dig bala, in a sign
 **Example: Johannes Brahms.** 7 May 1833, 03:30 local mean time, Hamburg (Rodden AA).
 
 <img src="/images/posts/jupiter-in-the-lagna-sign-by-sign/12-johannes-brahms.png" alt="Johannes Brahms: Jupiter in Pisces in the Lagna, North and South Indian charts" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
+*Planetary positions (sidereal, Lahiri ayanāṃśa; houses counted whole-sign from the Lagna; R = retrograde; true nodes):*
+
+| Graha | Sign | Degree | Nakṣatra (pada) | House |
+| --- | --- | --- | --- | --- |
+| **Lagna** | Pisces (Mīna) | 27°09′ | Revatī 4 | 1 |
+| Sun (Sūrya) | Aries (Meṣa) | 24°44′ | Bharaṇī 4 | 2 |
+| Moon (Candra) | Sagittarius (Dhanu) | 2°41′ | Mūla 1 | 10 |
+| Mars (Maṅgala) | Gemini (Mithuna) | 25°00′ | Punarvasu 2 | 4 |
+| Mercury (Budha) | Aries (Meṣa) | 0°22′ | Aśvinī 1 | 2 |
+| **Jupiter (Guru)** | Pisces (Mīna) | 28°35′ | Revatī 4 | 1 |
+| Venus (Śukra) | Taurus (Vṛṣabha) | 10°24′ R | Rohiṇī 1 | 3 |
+| Saturn (Śani) | Leo (Siṃha) | 29°58′ R | Uttara Phalgunī 1 | 6 |
+| Rāhu | Gemini (Mithuna) | 25°19′ | Punarvasu 2 | 4 |
+| Ketu | Sagittarius (Dhanu) | 25°19′ | Pūrva Āṣāḍhā 4 | 10 |
 
 | Jupiter | Dignity | Compound relation | Dig bala | Gap | Avasthā | Navāṃśa |
 | --- | --- | --- | --- | --- | --- | --- |
