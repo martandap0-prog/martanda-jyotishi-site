@@ -7,10 +7,12 @@
     I personally review every request and will write back to you by email with the next steps.
   </p>
 
-  <form name="consultation" method="POST" action="{{ "/consultation/thank-you/" | relURL }}"
-        data-netlify="true" netlify-honeypot="company" class="consult-form">
-    <input type="hidden" name="form-name" value="consultation">
-    <p class="hp-field"><label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off"></label></p>
+  <form name="consultation" method="POST" action="https://api.web3forms.com/submit" class="consult-form">
+    <input type="hidden" name="access_key" value="e03631cc-bf26-44de-a497-0cca9dfb6997">
+    <input type="hidden" name="subject" value="New consultation request – Mārtaṇḍa Jyotiṣī">
+    <input type="hidden" name="from_name" value="Mārtaṇḍa Jyotiṣī website">
+    <input type="hidden" name="redirect" value="{{ "/consultation/thank-you/" | absURL }}">
+    <p class="hp-field"><label>Leave this unticked: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
 
     <fieldset>
       <legend>About you</legend>
