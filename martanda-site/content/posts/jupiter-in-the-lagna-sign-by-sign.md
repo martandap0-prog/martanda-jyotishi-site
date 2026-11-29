@@ -160,7 +160,7 @@ Veṅkaṭeśa Daivajña's Sarvārtha Cintāmaṇi treats Jupiter in the Lagna u
 
 *"When Jupiter is in the Lagna, or aspects it from a watery sign, or when the Lagna is a watery sign joined by benefics or aspected by the best of the benefic grahas, they declare great stoutness of body."*
 
-B. Suryanarain Rao (spelled "Row" on the 1899 title page) comments that "Guru has been specially described as a stout planet", and that Jupiter in the Lagna in a watery sign makes the person put on flesh rapidly.
+B. Suryanarain Rao *(spelled "Row" on the 1899 title page)* comments that "Guru has been specially described as a stout planet", and that Jupiter in the Lagna in a watery sign makes the person put on flesh rapidly.
 
 On happiness, Veṅkaṭeśa says that when Jupiter is strong in a kendra from the Lagna and the Lagna lord is in Airāvatāṃśa (a high vaiśeṣikāṃśa), the native is happy from childhood, with wife, children, friends and wealth (2.236). And on longevity:
 
@@ -206,7 +206,7 @@ Two more of Parāśara's rules matter for Jupiter:
 
 *"Benefics that own kendras do not give good results."* And in 34.10 he adds that this **kendrādhipatya doṣa** grows stronger in the order Moon, Mercury, Jupiter, Venus. For Gemini and Virgo Lagnas, Jupiter owns two kendras (the 7th and 10th, or the 4th and 7th), so this fault applies to him fully.
 
-And for the three Lagnas where Jupiter is in his own or exaltation sign (Cancer, Sagittarius, Pisces), Parāśara's **Haṃsa yoga** forms:
+When the Lagna itself is Cancer, Sagittarius or Pisces, Jupiter rising there is in his exaltation sign (Cancer) or his own sign (Sagittarius, Pisces). He also occupies the 1st house, which is a kendra, and so Parāśara's **Haṃsa yoga** forms. The yoga needs both conditions together, dignity *and* a kendra. For a Cancer Lagna, Jupiter in his own sign Pisces stands in the 9th house, a trikoṇa, not a kendra, and does not form Haṃsa yoga. The rule:
 
 > स्वभोच्चगतकेन्द्रस्थैर्बलिभिश्च कुजादिभिः ।  
 > क्रमशो रुचको भद्रो हंसो मालव्य एव च ॥
@@ -909,7 +909,7 @@ This is a study, not a proof. Twelve charts, one per sign, cannot establish any 
 
 - **Bṛhajjātaka** of Varāhamihira: 1.19 (strength of the Lagna), 1.13–14 (exaltation and mūlatrikoṇa), 2.1 and 2.10 (Jupiter's significations and form), 19.9 (navāṃśa), 20.7 (Jupiter in the twelve houses), 20.10–11 (dignity and results). Devanagari text: sanskritdocuments.org.
 - **Sārāvalī** of Kalyāṇavarmā, translated by R. Santhanam, vol. I (Ranjan Publications, 1983): 4.25 (Jupiter's form), 4.34–35 (strength; dig bala), 5.2–14 (the nine avasthās and their results; retrogression in exaltation), 5.18 (Jupiter in a kendra); and vol. II: 27.1–24 (Jupiter in the twelve signs, summarised from Santhanam's translation, with his notes), 30.50 (Jupiter in the Lagna, with Santhanam's notes citing Garga and Bhṛgu).
-- **Sarvārtha Cintāmaṇi** of Veṅkaṭeśa Daivajña, with English translation and notes by B. Suryanarain Rao (1899; his name is spelled "Row" on the title page): chapter 2, stanzas 224–226 (Jupiter in the Lagna and stoutness), 236 (Jupiter strong in a kendra; happiness from childhood) and 246 (Lagna lord and Jupiter in kendras; long life). Stanza numbers follow Rao's edition. The result for combustion is cited from Santhanam's summary of Sarvārtha Cintāmaṇi, chapter 13, in his notes to Sārāvalī 5.13.
+- **Sarvārtha Cintāmaṇi** of Veṅkaṭeśa Daivajña, with English translation and notes by B. Suryanarain Rao (1899; *his name is spelled "Row" on the title page*): chapter 2, stanzas 224–226 (Jupiter in the Lagna and stoutness), 236 (Jupiter strong in a kendra; happiness from childhood) and 246 (Lagna lord and Jupiter in kendras; long life). Stanza numbers follow Rao's edition. The result for combustion is cited from Santhanam's summary of Sarvārtha Cintāmaṇi, chapter 13, in his notes to Sārāvalī 5.13.
 - **Phaladīpikā** of Mantreśvara: 2.12 (Jupiter's form), 4.2, 4.4, 4.7 and 4.11 (strength), 7.3 and 7.26 (retrograde and debilitated grahas; nīca-bhaṅga), 8.14 and 8.35 (Jupiter in the Lagna; degree of the bhāva). Devanagari text: sanskritdocuments.org; English: V. Subrahmanya Sastri (1950).
 - **Bṛhat Parāśara Horā Śāstra**: 24 (lords of the houses in the Lagna), 27.7–8 and 27.21 (dig bala; the eight motions), 33.85–88 (Jupiter in the kārakāṃśa), 34.2–4 and 34.10 (kendrādhipatya doṣa; malefic lordships), 75.1–2 and 75.13 (Haṃsa yoga). Verse numbers follow the sanskritdocuments.org edition, whose chapter numbers match Santhanam's; verse numbers may differ slightly in other editions.
 - **Jātaka Pārijāta** of Vaidyanātha Dīkṣita: 1.22 (gaṇḍānta), 2.35 (dig bala), 2.57 (Jupiter's form), 2.65 (where Jupiter is strong), 2.84 (bālādi avasthā). Devanagari text: sanskritdocuments.org.
