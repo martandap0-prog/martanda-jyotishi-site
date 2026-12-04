@@ -9,6 +9,8 @@ draft: false
 
 In Jyotiṣa, a graha is never "just" a planet. Each graha is a **kāraka**, a signifier, through which certain people, organs, objects, qualities and experiences come into our lives. When a ṛṣi says that the Sun is the father, he is not speaking metaphorically: he is telling us *where to look* in a chart when we want to judge the father.
 
+*(A note on scope: classical Jyotiṣa uses three kinds of kārakas. The **Naisargika** kārakas are the natural significators. The **Sthira** kārakas are fixed significators, used in the rules on longevity and bereavement. The **Cara** kārakas are variable significators and are central to the Jaimini system. This article covers the Naisargika kārakas: the significations that belong to each graha by its own nature, in every chart.)*
+
 This article brings together what the major classical texts say about the significations of each of the nine grahas, with references so that you can go back to the source yourself.
 
 ## The Texts Used
@@ -120,7 +122,7 @@ Rāhu and Ketu are not part of this verse. Their significations come mainly from
 
 **Further significations (UK Khaṇḍa 5):** the father, the soul, power and authority, the king, the bones, the right eye, wisdom, and travel through forests and hills.
 
-> **In practice:** Judge the father, authority, government, health and vitality, and the strength of a person's sense of self from Sūrya.
+> **In practice:** Judge the father, authority, government, the **heart**, health and vitality, and the strength of a person's sense of self from Sūrya.
 
 ---
 
@@ -238,7 +240,12 @@ Rāhu and Ketu are not part of this verse. Their significations come mainly from
 
 ## 6. Śukra (Venus)
 
-**Core nature:** Madana / kāma, desire (BJ 2.1), and vīrya, potency (BPHS 3.13). Venus is the other **minister** (BJ 2.1).
+**Core nature:** Venus is the other **minister** (BJ 2.1). The two classics describe his essence in slightly different words, and both are worth knowing:
+
+- **Varāhamihira (BJ 2.1):** *sitaś ca madanaḥ*. Venus is **madana**, desire: the pull of attraction, love and pleasure.
+- **Parāśara (BPHS 3.13):** Venus is the giver of **vīrya**: vitality, potency and the seed itself.
+
+These are two sides of one principle. Madana is desire as it is felt, and vīrya is the life-force that desire serves. This is why Venus rules both romance and reproduction, and both pleasure and procreative strength.
 
 **What Śukra signifies (PD 2.6):**
 - **Wealth**
@@ -300,7 +307,13 @@ Rāhu and Ketu are not part of this verse. Their significations come mainly from
 
 ## 8. Rāhu
 
-Rāhu does not appear in the Kālapuruṣa verse, and the earliest texts say little about his kārakatva. Most of his significations come from Phaladīpikā and especially Uttara Kālāmṛta.
+Rāhu and Ketu do not appear in the Kālapuruṣa verse of BJ 2.1 or BPHS 3.12–13. Parāśara still gives them a place, though:
+
+- **BPHS Ch. 3** describes the form and nature of both nodes, in the verses after those on Saturn. Rāhu has a smoky, dark-blue body, lives in forests, is fearsome, has a vāta (windy) temperament and is intelligent. Ketu is described as similar to Rāhu.
+- In the same chapter, BPHS gives the nodes their own colours, substances and directions alongside the seven grahas.
+- Some BPHS editions also have a separate section on Rāhu and Ketu, with their exaltation, own signs and nature. Its chapter number and contents vary between editions, so check your own copy.
+
+The detailed lists of what the nodes *signify* come mainly from Phaladīpikā and especially Uttara Kālāmṛta.
 
 **What Rāhu signifies (from Phaladīpikā Ch. 2):**
 - **Places (PD 2.16):** anthills, dark holes where serpents live, and the south-west direction
@@ -355,7 +368,7 @@ Other classical lists also make Ketu the karaka of the maternal grandfather.
 
 | Graha | Kālapuruṣa | Cabinet (BJ 2.1) | Key relations | Key significations |
 |---|---|---|---|---|
-| ☉ Sūrya | Soul | King | Father | Authority, government, vitality, self |
+| ☉ Sūrya | Soul | King | Father | Authority, government, heart, vitality, self |
 | ☽ Candra | Mind | Queen | Mother | Emotions, comfort, nourishment, public |
 | ♂ Maṅgala | Strength | Commander | Brothers | Land, courage, weapons, injuries |
 | ☿ Budha | Speech | Prince | Maternal uncle, friends | Learning, intellect, trade, writing |
