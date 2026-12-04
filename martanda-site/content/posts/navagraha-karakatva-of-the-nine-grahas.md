@@ -13,6 +13,8 @@ In Jyotiṣa, a graha is never "just" a planet. Each graha is a **kāraka**, a s
 
 This article brings together what the major classical texts say about the significations of each of the nine grahas, with references so that you can go back to the source yourself.
 
+<img src="/images/posts/navagraha-karakatva-of-the-nine-grahas/navagraha-mandala.png" alt="Navagraha maṇḍala: the nine grahas in their traditional positions, with Sūrya at the centre, each labelled with its essential kārakatva" style="display:block; width:100%; max-width:700px; margin:1.5rem auto;">
+
 ## The Texts Used
 
 | Abbreviation | Text | Author | Where the significations appear |
@@ -40,22 +42,15 @@ Varāhamihira (BJ 2.1):
 
 **Word by word:**
 
-| Sanskrit | Meaning |
-|---|---|
-| *kāla-ātmā* | the soul (ātmā) of Kāla, the Cosmic Person of Time |
-| *dinakṛt* | "the maker of the day," the Sun |
-| *manaḥ* | the mind |
-| *tuhinaguḥ* | "the one with cool rays," the Moon |
-| *sattvam* | strength, courage, inner fortitude |
-| *kujaḥ* | "born of the Earth," Mars |
-| *jñaḥ* | "the knower," Mercury |
-| *vacaḥ* | speech |
-| *jīvaḥ* | "the life-giver," Jupiter |
-| *jñāna-sukhe* | knowledge and happiness |
-| *sitaḥ ca* | and "the white one," Venus |
-| *madanaḥ* | desire, passion (kāma) |
-| *duḥkham* | sorrow, suffering |
-| *dineśa-ātmajaḥ* | "son of the lord of the day," Saturn, son of the Sun |
+| Sanskrit | Meaning | Sanskrit | Meaning |
+|---|---|---|---|
+| *kāla-ātmā* | the soul (ātmā) of Kāla, the Cosmic Person of Time | *dinakṛt* | "the maker of the day," the Sun |
+| *manaḥ* | the mind | *tuhinaguḥ* | "the one with cool rays," the Moon |
+| *sattvam* | strength, courage, inner fortitude | *kujaḥ* | "born of the Earth," Mars |
+| *jñaḥ* | "the knower," Mercury | *vacaḥ* | speech |
+| *jīvaḥ* | "the life-giver," Jupiter | *jñāna-sukhe* | knowledge and happiness |
+| *sitaḥ ca* | and "the white one," Venus | *madanaḥ* | desire, passion (kāma) |
+| *duḥkham* | sorrow, suffering | *dineśa-ātmajaḥ* | "son of the lord of the day," Saturn, son of the Sun |
 
 **Translation:** Of the Kālapuruṣa, the Sun is the soul and the Moon is the mind. Mars is his strength and Mercury his speech. Jupiter is his knowledge and happiness, Venus his desire, and Saturn, the son of the Sun, his sorrow.
 
@@ -69,18 +64,13 @@ Parāśara (BPHS 3.12) gives the same teaching:
 
 **Word by word:**
 
-| Sanskrit | Meaning |
-|---|---|
-| *sarva-ātmā* | the soul of all beings |
-| *ca* | and |
-| *divā-nāthaḥ* | "the lord of the day," the Sun |
-| *manaḥ* | the mind |
-| *kumuda-bāndhavaḥ* | "the friend of the night-blooming lily (kumuda)," the Moon |
-| *sattvam* | strength, courage |
-| *kujaḥ* | Mars, the son of the Earth |
-| *budhaiḥ proktaḥ* | is declared by the wise |
-| *budhaḥ* | Mercury |
-| *vāṇī-pradāyakaḥ* | the giver of speech |
+| Sanskrit | Meaning | Sanskrit | Meaning |
+|---|---|---|---|
+| *sarva-ātmā* | the soul of all beings | *ca* | and |
+| *divā-nāthaḥ* | "the lord of the day," the Sun | *manaḥ* | the mind |
+| *kumuda-bāndhavaḥ* | "the friend of the night-blooming lily (kumuda)," the Moon | *sattvam* | strength, courage |
+| *kujaḥ* | Mars, the son of the Earth | *budhaiḥ proktaḥ* | is declared by the wise |
+| *budhaḥ* | Mercury | *vāṇī-pradāyakaḥ* | the giver of speech |
 
 **Translation:** The Sun, lord of the day, is the soul of all. The Moon, friend of the night-lily, is the mind. The wise declare Mars to be strength, and Mercury is the giver of speech.
 
