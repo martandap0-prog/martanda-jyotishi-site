@@ -23,6 +23,8 @@ This cosmic person is the **Kālapuruṣa**. Aries is his head, Taurus his face,
 
 Varāhamihira adds two things a beginner should know from the start (Bṛhat Jātaka 1.4). First, rāśi, kṣetra, gṛha, ṛkṣa, bha and bhavana are all names for the same thing. Second, each sign holds nine *quarters* (pādas) of the lunar mansions, the nakṣatras, counted from Aśvinī. The sign gives the broad colour; the nakṣatras inside it give the finer shades. This article stays with the signs. Our companion article in the *Going Deeper* section, *[Rāśi and Nakṣatra: The Thirty-Six Shades of the Zodiac](https://www.martandajyotishi.com/posts/rasi-and-naksatra-the-thirty-six-shades-of-the-zodiac/)*, takes up the nakṣatras within each sign.
 
+<img src="/images/posts/the-twelve-rasis-a-beginners-guide/twelve-rasis-kalapurusa.png" alt="The twelve rāśis as the body of Kālapuruṣa: each sign with its lord, limb, element, quality and classical colour" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
 ## The families of signs
 
 A rāśi is also a "group" in a second sense: every sign belongs to several families at once, and each family tells you something different about it. Learn these groups first and the individual signs become easy to remember.

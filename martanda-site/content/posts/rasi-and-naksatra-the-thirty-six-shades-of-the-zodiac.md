@@ -28,6 +28,8 @@ Twenty-seven nakṣatras of 13°20′ each, every one divided into four pādas o
 
 That gives thirty-six sign–nakṣatra segments around the zodiac. This article walks through all thirty-six and asks one question of each: what kind of person is born when the **lagna** or the **Moon** falls in this segment? It is written for students who already know the twelve signs; if you do not, start with *[The Twelve Rāśis: A Beginner's Guide](https://www.martandajyotishi.com/posts/the-twelve-rasis-a-beginners-guide/)* in our Beginner section.
 
+<img src="/images/posts/rasi-and-naksatra-the-thirty-six-shades-of-the-zodiac/rasi-naksatra-wheel.png" alt="Wheel of the twelve rāśis, twenty-seven nakṣatras with their lords, 108 pādas and the three gaṇḍānta junctions" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
 ## How to blend sign and nakṣatra
 
 Read every segment in three layers.
