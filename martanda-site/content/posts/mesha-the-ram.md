@@ -15,15 +15,7 @@ Every journey through the zodiac begins with a spark. That beginning is **Meṣa
 
 {{< youtube kyDuig1dflA >}}
 
-## Vṛṣabha: The Bull
-
-After the spark comes the ground. The second film in the series follows the fire of Meṣa into **Vṛṣabha**, the earth where the spark takes root.
-
-<video controls preload="metadata" poster="/images/posts/vrishabha-thumbnail.jpg" style="display:block; width:100%; max-width:800px; margin:1.5rem auto; border-radius:6px;">
-  <source src="/videos/vrishabha-the-bull.mp4" type="video/mp4">
-</video>
-
-## Meṣa at a glance
+## At a glance
 
 | | |
 |---|---|
