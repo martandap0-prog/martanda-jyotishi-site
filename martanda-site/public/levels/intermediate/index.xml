@@ -10,15 +10,50 @@
 		
 		
 		
-			<lastBuildDate>Fri, 21 Aug 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/levels/intermediate/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Rāśi and Nakṣatra: The Thirty-Six Shades of the Zodiac</title>
+				<link>http://localhost:1313/posts/rasi-and-naksatra-the-thirty-six-shades-of-the-zodiac/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/rasi-and-naksatra-the-thirty-six-shades-of-the-zodiac/</guid>
+				<description>Every sign holds two or three nakṣatras. All thirty-six sign–nakṣatra segments and their 108 pādas, read for the lagna and the Moon, with Varāhamihira&#39;s verses on the Moon in each sign and each nakṣatra.</description>
+			</item>
+			<item>
+				<title>Upapada Lagna: The Marriage Pada in the Classical Texts</title>
+				<link>http://localhost:1313/posts/upapada-lagna-classical-texts/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/upapada-lagna-classical-texts/</guid>
+				<description>What Parāśara and Jaimini actually say about the Upapada Lagna: how to calculate it, the rules for the Upapada and the 2nd house from it, what the texts say about the spouse and about more than one marriage, with two worked charts.</description>
+			</item>
+			<item>
+				<title>Marriage Compatibility in Jyotiṣa: Seven Points Beyond the Guṇa Score</title>
+				<link>http://localhost:1313/posts/marriage-compatibility-seven-points-beyond-the-guna-score/</link>
+				<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/marriage-compatibility-seven-points-beyond-the-guna-score/</guid>
+				<description>Why a guṇa score of 21.5 can pass a match that later breaks. Seven classical tests, from Aṣṭakūṭa and Maṅgala doṣa to the Navāṁśa, Upapada Lagna and daśā timing, each explained and then applied to one real couple married for twenty-five years.</description>
+			</item>
+			<item>
+				<title>The Names of Praise: Stuti, Stotra, Sūkta and Their Kin</title>
+				<link>http://localhost:1313/posts/the-names-of-praise/</link>
+				<pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/the-names-of-praise/</guid>
+				<description>What sūkta, stotra, stuti, aṣṭakam, kavaca, sahasranāma, bhujaṅgam and the other names for hymns actually mean — each traced to the classical text that defines or first uses it.</description>
+			</item>
+			<item>
 				<title>Understanding the Navāṃśa Chart</title>
 				<link>http://localhost:1313/posts/understanding-navamsa/</link>
-				<pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
+				<pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/posts/understanding-navamsa/</guid>
-				<description>An introduction to the D9 chart — why it matters as much as, sometimes more than, the Rāśi chart itself.</description>
+				<description>How the D9 is built, what Parāśara and Varāhamihira actually say about it, why it must be read beside the rāśi, and what you see through it — from marriage and planetary strength to the kārakāṃśa.</description>
+			</item>
+			<item>
+				<title>The Four Levels of Speech — Parā, Paśyantī, Madhyamā, Vaikharī</title>
+				<link>http://localhost:1313/posts/the-four-levels-of-speech/</link>
+				<pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/the-four-levels-of-speech/</guid>
+				<description>How the Ṛgveda, the Pāṇinīya Śikṣā, Bhartṛhari&#39;s Vākyapadīya and the Śaiva–Śākta tradition describe the four stages of Vāk — from unmanifest Parā to spoken Vaikharī — and why it matters for mantra and Jyotiṣa.</description>
 			</item>
 	</channel>
 </rss>

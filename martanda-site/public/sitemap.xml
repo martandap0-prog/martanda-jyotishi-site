@@ -2,34 +2,105 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/posts/kuja-dosa-mars-and-marriage/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/levels/</loc>
-    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/levels/research/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/mangala-nica-debilitated-mars/</loc>
+    <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/mangala-ucca-exalted-mars/</loc>
+    <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/surya-nica-debilitated-sun/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/levels/beginner/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/guru-in-the-twelve-rasis-in-the-lagna-and-beyond/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/levels/intermediate/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/rasi-and-naksatra-the-thirty-six-shades-of-the-zodiac/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/the-twelve-rasis-a-beginners-guide/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/ucca-exaltation-of-planets-in-classical-jyotisa/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/nica-debilitation-of-planets-in-classical-jyotisa/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/navagraha-karakatva-of-the-nine-grahas/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/jupiter-in-the-lagna-sign-by-sign/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/ketu-in-upapada-lagna-sign-by-sign/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/upapada-lagna-classical-texts/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/marriage-compatibility-seven-points-beyond-the-guna-score/</loc>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/mesha-the-ram/</loc>
+    <lastmod>2026-11-23T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/vrishabha-the-bull/</loc>
+    <lastmod>2026-11-23T00:00:00+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/saravali-moon-aspects/</loc>
+    <lastmod>2026-11-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/navagraha-flowers-part-a/</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/flowers-of-the-gods-part-b/</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/the-names-of-praise/</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/understanding-navamsa/</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/chandas-vedic-science-of-metre/</loc>
     <lastmod>2026-10-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/the-four-levels-of-speech/</loc>
     <lastmod>2026-10-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/levels/beginner/</loc>
-    <lastmod>2026-08-21T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/posts/gayatri-mantra-origins-and-jyotisa/</loc>
+    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/vyahriti-the-sacred-utterances/</loc>
+    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/how-to-read-a-horoscope---explained-from-absolute-zero/</loc>
     <lastmod>2026-08-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/levels/intermediate/</loc>
-    <lastmod>2026-08-21T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/understanding-navamsa/</loc>
-    <lastmod>2026-08-21T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/what-is-vedic-jyotisa-and-how-is-it-different-from-western-astrology/</loc>
     <lastmod>2026-08-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/consultation/</loc>
   </url>
 </urlset>

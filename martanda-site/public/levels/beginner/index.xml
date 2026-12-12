@@ -10,9 +10,37 @@
 		
 		
 		
-			<lastBuildDate>Fri, 21 Aug 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/levels/beginner/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Twelve Rāśis: A Beginner&#39;s Guide</title>
+				<link>http://localhost:1313/posts/the-twelve-rasis-a-beginners-guide/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/the-twelve-rasis-a-beginners-guide/</guid>
+				<description>What a rāśi is, the families the twelve signs belong to (element, quality, gender, doṣa, day and night, rising), their classical colours, and each sign described in Parāśara&#39;s own words.</description>
+			</item>
+			<item>
+				<title>The Kārakatva of the Navagrahas: What Each Graha Signifies, According to the Classics</title>
+				<link>http://localhost:1313/posts/navagraha-karakatva-of-the-nine-grahas/</link>
+				<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/navagraha-karakatva-of-the-nine-grahas/</guid>
+				<description>What each of the nine grahas signifies, drawn from Bṛhat Parāśara Horā Śāstra, Bṛhat Jātaka, Phaladīpikā and Uttara Kālāmṛta, with verse references and translations of the key ślokas.</description>
+			</item>
+			<item>
+				<title>Meṣa: The Ram</title>
+				<link>http://localhost:1313/posts/mesha-the-ram/</link>
+				<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/mesha-the-ram/</guid>
+				<description>The first of the twelve rāśis: where the zodiac begins. A short film narrated by Mārtaṇḍa Jyotiṣī.</description>
+			</item>
+			<item>
+				<title>Vṛṣabha: The Bull</title>
+				<link>http://localhost:1313/posts/vrishabha-the-bull/</link>
+				<pubDate>Mon, 23 Nov 2026 00:00:00 +0530</pubDate>
+				<guid>http://localhost:1313/posts/vrishabha-the-bull/</guid>
+				<description>The second of the twelve rāśis: where the spark takes root. A short film narrated by Mārtaṇḍa Jyotiṣī.</description>
+			</item>
 			<item>
 				<title>How to Read a Horoscope - Explained From Absolute Zero</title>
 				<link>http://localhost:1313/posts/how-to-read-a-horoscope---explained-from-absolute-zero/</link>
