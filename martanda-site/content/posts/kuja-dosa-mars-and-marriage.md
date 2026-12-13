@@ -3,7 +3,7 @@ title: "Kuja Doṣa: What the Classical Texts Actually Say About Mars and Marria
 date: 2026-12-12
 tags: ["Kuja Doṣa", "Maṅgala Doṣa", "Manglik", "Mars", "Marriage", "Vivāha", "Bṛhajjātaka", "Bṛhatsaṃhitā", "Phaladīpikā", "Remedies", "Research"]
 levels: ["research"]
-summary: "Where the fear of Kuja doṣa comes from, verse by verse: Varāhamihira's rules for the wedding moment, his verses on women's charts, the later six-house rule and its many exceptions, Mars house by house, how common the 'doṣa' really is, twelve real charts, and the remedies the texts themselves prescribe."
+summary: "Where the fear of Kuja doṣa comes from, verse by verse: Varāhamihira's rules for the wedding moment, his verses on women's charts, the later six-house rule and its many exceptions, Mars house by house, how common the 'doṣa' really is, twelve real charts, two anonymised charts from practice, and the remedies the texts themselves prescribe."
 draft: false
 ---
 
@@ -368,6 +368,32 @@ Two patterns stand out at once. Sophia Loren's Mars is in a doṣa house from th
 
 **What the twelve charts show.** Seven of the twelve had long, lasting marriages; two married again after a divorce; one married briefly; one married at the end of his life; one never married. All twelve have Kuja doṣa. The doṣa does not separate these outcomes. The 7th lord, Venus, Jupiter's protection, and the union of Mars with the marriage significators do.
 
+## Two charts from practice: the same Mars, two marriages
+
+The twelve charts above are public lives. The two below come from our own consultations. Names and birth data are withheld, and the charts show placements only. We include them because they make the point more sharply than any famous chart can: **both natives have Kanyā lagna with Mars in the lagna.** By the six-house rule they carry the same doṣa from the same point, and the manuals' sign exemptions help neither of them. Kanyā is a dual sign, Mars has no dignity there, and Jupiter aspects neither Mars. Their marriages went very differently.
+
+### Practice chart 1: Mars with Saturn
+
+<img src="/images/posts/kuja-dosa-mars-and-marriage/practice-1-charts.png" alt="Practice chart 1: rāśi and navāṁśa charts in North and South Indian styles, Maṅgala highlighted" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
+**The chart.** A man, Kanyā lagna, with Mars in the lagna beside Saturn. Saturn is the ātmakāraka and vargottama. From the Moon (exalted in Vṛṣabha, in the 9th) Mars is 5th, and from Venus (in Makara, in the 5th) 9th, so the doṣa is counted from the lagna only. None of the exceptions in the table applies. *Phalitamārtaṇḍa* 21.33 gives Saturn in the lagna the same result as Mars, so by the letter of the later rule the doṣa is doubled. Both planets aspect the 7th (Mīna), and the 7th lord Jupiter, though placed in the 2nd, falls in Makara in the navāṁśa.
+
+**What protects the marriage.** Venus, the kāraka of marriage, sits with the lagna lord Mercury in the 5th, a trikoṇa. In the navāṁśa Venus is in its own sign Vṛṣabha, in the D9 lagna, together with Mars, who is the D9's 7th lord. The Moon is exalted. Mars is joined to the lagna and to the spouse's planet in the navāṁśa, not to a fallen Venus in the rāśi.
+
+**The marriage.** He is married with children, and the marriage has lasted. It has also run hot for years: control, friction and argument, sharpening as his wife's own career has grown. The strain is strongest now, in the daśā of Jupiter, the 7th lord, with Venus as sub-lord. This is Mars in the lagna as the texts describe him: a dominant temper that the partner has to live with. It is not loss.
+
+### Practice chart 2: Mars with Rāhu and a fallen Venus
+
+<img src="/images/posts/kuja-dosa-mars-and-marriage/practice-2-charts.png" alt="Practice chart 2: rāśi and navāṁśa charts in North and South Indian styles, Maṅgala highlighted" style="display:block; width:100%; max-width:800px; margin:1.5rem auto;">
+
+**The chart.** A woman, Kanyā lagna, with Mars in the lagna beside Rāhu and Venus. Venus is debilitated almost at its deepest point, and none of the four nīcabhaṅga conditions is met. It stays in Kanyā in the navāṁśa, so it is vargottama in its fall. This Venus is also the ātmakāraka and the lord of the Upapada (Vṛṣabha). Mars is 4th from the Moon (Mithuna) and conjoined with Venus, so the doṣa is counted from all three points. In the navāṁśa Mars himself falls, in Karka. Ketu occupies the 7th, and the exalted 7th lord Jupiter aspects it from Karka with its 9th aspect.
+
+**The marriage.** It lasted about twenty-five years and ended when she left. The separation came in the antardaśā of Jupiter, the 7th lord and dārakāraka. Varāhamihira's grading in *Bṛhajjātaka* 24.9 fits closely, if Ketu is counted among the malefics as later astrologers count him: a malefic in the 7th aspected by a benefic gives separation, not widowhood. The verse speaks of the wife being left; here it was she who left, but the outcome it grades, a bond broken with both partners living, is the same. Exalted Jupiter's protection of the 7th shows in the long years the marriage did last.
+
+### What the pair shows
+
+Same lagna, same house for Mars, the same "doṣa". If anything, the first chart looks worse on paper, with Saturn doubling Mars and aspecting the 7th. What separates the two outcomes is not Mars's house but **what Mars touches**. In the first chart Mars sits with Saturn, and Venus is strong elsewhere, in a trikoṇa with the lagna lord and in its own sign in the navāṁśa. In the second, Mars sits on a fallen Venus who is at once the ātmakāraka and the Upapada lord, with Rāhu beside them, and Mars falls in the navāṁśa. This is the same lesson as Salman Khan's chart: flag Mars when he afflicts the significators of marriage, not when he merely occupies a house on a list.
+
 ## Demystifying the fear
 
 - **The oldest verses are about the wedding hour,** which can be chosen. They put the Sun beside Mars, give Saturn the widowhood in the 7th, and give harsher results in the 8th to benefics than to Mars.
@@ -376,7 +402,7 @@ Two patterns stand out at once. Sophia Loren's Mars is in a doṣa house from th
 - **The same tradition gives many exceptions.** Equal doṣa in both charts is itself the first remedy.
 - **The rule applies to both partners.** Treating it as a defect of the woman's chart has no textual basis.
 - **Marriage is judged from the 7th house and lord, the 8th, Venus and the navāṃśa.** Mars's house is one input among many.
-- **Real charts confirm it.** In the twelve examples above, every chart has the doṣa, and the marriages range from 73 years to none at all.
+- **Real charts confirm it.** In the twelve examples above, every chart has the doṣa, and the marriages range from 73 years to none at all. Two charts from practice, with Mars in the same lagna, show a marriage under strain that holds and one that ended: what Mars touches, not where he sits, made the difference.
 
 A Mars in these houses tells us that the native brings fire into the marriage. Fire can burn a house or keep it warm. The right response is to examine it, match it and give it a channel, not to fear it.
 

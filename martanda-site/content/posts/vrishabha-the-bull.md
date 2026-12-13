@@ -37,6 +37,6 @@ After the spark comes the ground. That ground is **Vṛṣabha**, the Bull, the 
 
 Earth holds firmly, sometimes too firmly. Earth that only holds becomes stubbornness. Earth that is tended becomes a field, and a field feeds many.
 
-Start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
+Start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/). Next: [Mithuna: The Pair](/posts/mithuna-the-pair/).
 
 *Source for the sign's qualities: Bṛhat Parāśara Horā Śāstra, chapter on the nature of the rāśis.*
