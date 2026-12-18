@@ -38,6 +38,6 @@ Fire gave the spark. Earth gave the ground. Now comes the breath that moves betw
 
 Air moves easily, sometimes too easily. Air that only moves becomes restlessness. Air that is gathered becomes breath, and breath becomes speech, and speech joins one heart to another.
 
-Continue from [Vṛṣabha: The Bull](/posts/vrishabha-the-bull/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
+Continue from [Vṛṣabha: The Bull](/posts/vrishabha-the-bull/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/). Next: [Karka: The Crab](/posts/karka-the-crab/).
 
 *Source for the sign's qualities: Bṛhat Parāśara Horā Śāstra, chapter on the nature of the rāśis. Rāhu's exaltation in Mithuna follows our living paramparā; other texts place it elsewhere.*
