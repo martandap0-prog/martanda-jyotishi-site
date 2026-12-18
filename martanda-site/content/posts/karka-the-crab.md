@@ -13,9 +13,7 @@ levels: ["beginner"]
 
 Fire gave the spark, Earth gave the ground, Air gave the breath. Now comes the water that holds them all. That water is **Karka**, the Crab, the fourth of the twelve rāśis.
 
-<video controls preload="metadata" poster="/images/posts/karka-thumbnail.jpg" style="display:block; width:100%; max-width:800px; margin:1.5rem auto; border-radius:6px;">
-  <source src="/videos/karka-the-crab.mp4" type="video/mp4">
-</video>
+{{< youtube -XUgLrqS044 >}}
 
 ## At a glance
 
@@ -39,6 +37,6 @@ Fire gave the spark, Earth gave the ground, Air gave the breath. Now comes the w
 
 The crab carries its home on its back: hard outside, soft within. But water held too tightly becomes a pond, and a pond grows still. Water that is held and then let go becomes a river, and a river feeds every field it passes.
 
-Continue from [Mithuna: The Pair](/posts/mithuna-the-pair/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
+Continue from [Mithuna: The Pair](/posts/mithuna-the-pair/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/). Next: [Siṃha: The Lion](/posts/simha-the-lion/).
 
 *Source for the sign's qualities: Bṛhat Parāśara Horā Śāstra, chapter on the nature of the rāśis.*

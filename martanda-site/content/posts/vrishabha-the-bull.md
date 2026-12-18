@@ -13,9 +13,7 @@ levels: ["beginner"]
 
 After the spark comes the ground. That ground is **Vṛṣabha**, the Bull, the second of the twelve rāśis.
 
-<video controls preload="metadata" poster="/images/posts/vrishabha-thumbnail.jpg" style="display:block; width:100%; max-width:800px; margin:1.5rem auto; border-radius:6px;">
-  <source src="/videos/vrishabha-the-bull.mp4" type="video/mp4">
-</video>
+{{< youtube QyiypJkS9N0 >}}
 
 ## At a glance
 

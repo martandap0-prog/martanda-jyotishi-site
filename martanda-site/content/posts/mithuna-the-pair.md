@@ -13,9 +13,7 @@ levels: ["beginner"]
 
 Fire gave the spark. Earth gave the ground. Now comes the breath that moves between them. That breath is **Mithuna**, the Pair, the third of the twelve rāśis.
 
-<video controls preload="metadata" poster="/images/posts/mithuna-thumbnail.jpg" style="display:block; width:100%; max-width:800px; margin:1.5rem auto; border-radius:6px;">
-  <source src="/videos/mithuna-the-pair.mp4" type="video/mp4">
-</video>
+{{< youtube 8jzorWcp4YY >}}
 
 ## At a glance
 
