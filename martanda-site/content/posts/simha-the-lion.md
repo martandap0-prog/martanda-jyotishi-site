@@ -37,6 +37,6 @@ Fire gave the spark, Earth gave the ground, Air gave the breath, Water gave the 
 
 The Sun does not ask to be seen; it shines, and the world can see. Fire that shines only for itself becomes pride, and pride burns its own house. Fire that shines for others becomes a Sun, and a king who serves is a king forever.
 
-Continue from [Karka: The Crab](/posts/karka-the-crab/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
+Continue from [Karka: The Crab](/posts/karka-the-crab/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/). Next: [Kanyā: The Maiden](/posts/kanya-the-maiden/).
 
 *Source for the sign's qualities: Bṛhat Parāśara Horā Śāstra, chapters on the nature of the rāśis and the grahas.*
