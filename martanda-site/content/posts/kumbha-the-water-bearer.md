@@ -46,6 +46,6 @@ While the Sun is in Kumbha, from around the 13th of February, comes Mahāśivar�
 
 One pot of water kept quenches one thirst. The same pot poured into the well becomes water for the whole village. But one who loves all humanity can forget the one person standing before him. One who gives to the many, and still sees each face, carries the pot of the gods.
 
-Next: [Mīna: The Fishes](/posts/mina-the-fishes/). Continue from [Makara: The Sea-Dragon](/posts/makara-the-sea-dragon/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
+Continue from [Makara: The Sea-Dragon](/posts/makara-the-sea-dragon/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
 
 *Source for the sign's qualities: Bṛhat Parāśara Horā Śāstra, chapters on the nature of the rāśis and on exaltation and debilitation.*
