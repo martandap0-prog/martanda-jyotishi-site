@@ -13,9 +13,7 @@ levels: ["beginner"]
 
 The scales have been weighed. Now we go beneath the surface, to what is hidden and what lies waiting in the dark. Depth, secrets, rebirth: that depth is **Vṛścika**, the Scorpion, the eighth of the twelve rāśis.
 
-<video controls preload="metadata" playsinline poster="/images/posts/vrishchika-thumbnail.jpg" style="width:100%;height:auto;border-radius:8px;">
-  <source src="/videos/vrishchika-the-scorpion.mp4" type="video/mp4">
-</video>
+{{< youtube 1Rq3qwWtBN4 >}}
 
 ## At a glance
 

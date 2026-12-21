@@ -13,9 +13,7 @@ levels: ["beginner"]
 
 Out of the dark rises the one who was reborn. He lifts a bow and looks to the far horizon. That archer is **Dhanu**, the Archer, the ninth of the twelve rāśis.
 
-<video controls preload="metadata" playsinline poster="/images/posts/dhanu-thumbnail.jpg" style="width:100%;height:auto;border-radius:8px;">
-  <source src="/videos/dhanu-the-archer.mp4" type="video/mp4">
-</video>
+{{< youtube j_yjtx91BkQ >}}
 
 ## At a glance
 
