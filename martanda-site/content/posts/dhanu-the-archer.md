@@ -43,6 +43,6 @@ When the Sun enters sidereal Dhanu, around the 16th of December, Dhanurmāsa beg
 
 The arrow does not choose its target; the archer does. And the arrow flies only as far as the bow was drawn back. But the archer who aims at everything hits nothing, and the teacher who only preaches is heard by no one. The archer who aims at one true goal, and lives what he teaches, becomes the guide for all who come after.
 
-Continue from [Vṛścika: The Scorpion](/posts/vrishchika-the-scorpion/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
+Next: [Makara: The Sea-Dragon](/posts/makara-the-sea-dragon/). Continue from [Vṛścika: The Scorpion](/posts/vrishchika-the-scorpion/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
 
 *Source for the sign's qualities: Bṛhat Parāśara Horā Śāstra, chapters on the nature of the rāśis and on exaltation and debilitation.*
