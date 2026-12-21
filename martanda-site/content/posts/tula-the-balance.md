@@ -13,7 +13,7 @@ levels: ["beginner"]
 
 The harvest is gathered. Now it must be weighed, and shared, and traded fairly between one person and another. That measure is **Tulā**, the Balance, the seventh of the twelve rāśis.
 
-<video controls preload="metadata" playsinline poster="/images/posts/tula-thumbnail.jpg" style="width:100%;border-radius:8px;"><source src="/videos/tula-the-balance.mp4" type="video/mp4"></video>
+{{< youtube yH4nNQ4MU6Y >}}
 
 ## At a glance
 
@@ -38,6 +38,6 @@ The harvest is gathered. Now it must be weighed, and shared, and traded fairly b
 
 A scale with one pan is not a scale: I cannot know my weight until someone stands across from me. A scale that is always moving never comes to rest, and a mind that always weighs never decides. A scale that comes to rest shows the truth, and two who meet in truth are at peace.
 
-Continue from [Kanyā: The Maiden](/posts/kanya-the-maiden/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
+Next: [Vṛścika: The Scorpion](/posts/vrishchika-the-scorpion/). Continue from [Kanyā: The Maiden](/posts/kanya-the-maiden/), or start from the beginning with [Meṣa: The Ram](/posts/mesha-the-ram/).
 
 *Source for the sign's qualities: Bṛhat Parāśara Horā Śāstra, chapters on the nature of the rāśis and on exaltation and debilitation.*

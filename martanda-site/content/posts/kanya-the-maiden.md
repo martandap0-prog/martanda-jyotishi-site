@@ -13,7 +13,7 @@ levels: ["beginner"]
 
 The king has taken his throne. Now the earth returns, not as a field to plough, but as a harvest, gathered by careful hands. That earth is **Kanyā**, the Maiden, the sixth of the twelve rāśis.
 
-<video controls preload="metadata" playsinline poster="/images/posts/kanya-thumbnail.jpg" style="width:100%;border-radius:8px;"><source src="/videos/kanya-the-maiden.mp4" type="video/mp4"></video>
+{{< youtube E17LT20JObg >}}
 
 ## At a glance
 
