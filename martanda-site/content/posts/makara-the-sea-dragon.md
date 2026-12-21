@@ -13,9 +13,7 @@ levels: ["beginner"]
 
 The arrow has found its aim. Now comes the long climb, step by step, up the mountain of our work. That climb is **Makara**, the Sea-Dragon, the tenth of the twelve rāśis.
 
-<video controls preload="metadata" playsinline poster="/images/posts/makara-thumbnail.jpg" style="width:100%;height:auto;border-radius:8px;">
-  <source src="/videos/makara-the-sea-dragon.mp4" type="video/mp4">
-</video>
+{{< youtube QHoc_OMq7OI >}}
 
 ## At a glance
 

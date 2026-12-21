@@ -9,7 +9,6 @@ categories: ["Rāśis"]
 author: "Mārtaṇḍa Jyotiṣī"
 images: ["/images/posts/mina-thumbnail.jpg"]
 levels: ["beginner"]
-draft: true
 ---
 
 The water has been carried and shared. Now every river, every pot, every drop returns at last to the sea. Ocean, surrender, freedom: that ocean is **Mīna**, the Fishes, the twelfth and last of the rāśis.
