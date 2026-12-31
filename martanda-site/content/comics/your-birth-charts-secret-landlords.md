@@ -6,6 +6,7 @@ levels: ["beginner"]
 summary: "Maya's app says Mars in Capricorn means unstoppable drive, so why do her projects keep stalling? A comic about the dispositor (pāka), the planet that owns the sign another planet sits in."
 draft: false
 number: 2
+youtube: "aMRKR5ELLeE"
 images_dir: "/images/comics/your-birth-charts-secret-landlords/"
 pages:
   - "Maya asks Arjun why her projects stall when her app promised that Mars in Capricorn means unstoppable drive. Arjun explains that the app ignored who owns the sign: every sign has a permanent owner, its dispositor or pāka. Mars is ready to work, but its landlord is Saturn."

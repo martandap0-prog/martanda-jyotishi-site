@@ -6,6 +6,7 @@ levels: ["beginner"]
 summary: "Maya says she is a Leo. Mārtaṇḍa asks: your Sun or your Moon? A bus ride through the twelve rāśis, with the symbol, element, nature and ruler of each."
 draft: false
 number: 1
+youtube: "xG4bo0g390I"
 images_dir: "/images/comics/twelve-towns-on-the-suns-road/"
 pages:
   - "At a bus stop Maya says she is a Leo. Martanda, her Jyotish guide, asks whether she means her Sun or her Moon. In Jyotish, he says, signs are places on a sky road, not labels. The circular road spans 360 degrees and holds twelve equal towns of 30 degrees, called rashis."
