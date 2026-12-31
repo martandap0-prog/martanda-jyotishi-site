@@ -32,14 +32,20 @@
   </a>
 </p>
 
+{{ $shown := false }}
 {{ with (where .Site.RegularPages "Section" "comics").ByDate.Reverse }}
-{{ $c := index . 0 }}
 <div style="max-width:600px; margin:2.5rem auto 0;">
   <h3 style="text-align:center; color:var(--peacock-dark);">New: Jyotiṣa in Comics</h3>
-  <a class="comic-card" href="{{ $c.RelPermalink }}">
-    <img src="{{ printf "%scover.webp" $c.Params.images_dir | relURL }}" width="1280" height="720" alt="">
-    <div><h2>{{ $c.Title }}</h2><p>{{ $c.Params.summary }}</p></div>
+  {{ range . }}
+  {{ $future := .Date.After now }}
+  {{ if or $future (not $shown) }}
+  <a class="comic-card" href="{{ .RelPermalink }}" data-latest data-from="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}"{{ if $future }} hidden{{ end }}>
+    <img src="{{ printf "%scover.webp" .Params.images_dir | relURL }}" width="1280" height="720" loading="lazy" alt="">
+    <div><h2>{{ .Title }}</h2><p>{{ .Params.summary }}</p></div>
   </a>
+  {{ if not $future }}{{ $shown = true }}{{ end }}
+  {{ end }}
+  {{ end }}
 </div>
 {{ end }}
 

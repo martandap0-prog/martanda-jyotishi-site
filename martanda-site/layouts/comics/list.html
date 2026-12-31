@@ -5,7 +5,7 @@
 </div>
 <div class="comic-grid">
 {{ range .Pages.ByParam "number" }}
-  <a class="comic-card" href="{{ .RelPermalink }}">
+  <a class="comic-card" href="{{ .RelPermalink }}" data-from="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}"{{ if .Date.After now }} hidden{{ end }}>
     <img src="{{ printf "%scover.webp" .Params.images_dir | relURL }}" width="1280" height="720" alt="">
     <div>
       <h2>{{ .Title }}</h2>

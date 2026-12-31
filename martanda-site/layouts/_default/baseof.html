@@ -6,6 +6,7 @@
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
   {{ if .IsHome }}<meta name="description" content="{{ .Site.Params.tagline }}">{{ else }}<meta name="description" content="{{ .Summary | plainify | truncate 150 }}">{{ end }}
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+<style>[hidden]{display:none!important}</style>
 </head>
 <body>
   <header class="site-header">
@@ -213,5 +214,14 @@
   <footer>
     &copy; {{ now.Year }} Mārtaṇḍa Jyotiṣī. Classical Jyotiṣa in the Parāśara &amp; Jaimini traditions.
   </footer>
+<script>
+/* Scheduled comics: show each card once its release date has come */
+(function () {
+  var now = Date.now();
+  document.querySelectorAll("[data-from]").forEach(function (e) { e.hidden = now < Date.parse(e.dataset.from); });
+  var latest = Array.prototype.filter.call(document.querySelectorAll("[data-latest]"), function (e) { return !e.hidden; });
+  latest.forEach(function (e, i) { e.hidden = i > 0; });
+})();
+</script>
 </body>
 </html>

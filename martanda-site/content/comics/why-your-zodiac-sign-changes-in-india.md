@@ -6,6 +6,8 @@ levels: ["beginner"]
 summary: "Anshula is a Leo in Linda Goodman's book, so why does the Siṃha rāśiphal feel like a stranger? A comic about two zodiacs, the Moon sign and the Lagna."
 draft: false
 number: 3
+youtube: "-Ig2asg3IsU"
+youtube_from: "2027-01-04T00:00:00+05:30"
 images_dir: "/images/comics/why-your-zodiac-sign-changes-in-india/"
 pages:
   - "Anshula, born on 5 August, is a Leo in Linda Goodman's book, but the Simha horoscope in her Indian newspaper feels like a stranger. Martanda, her Jyotish guide, says she has made two mistakes at once: reading a rashiphal with a Western Sun sign uses the wrong sky map and the wrong planet."

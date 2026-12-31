@@ -26,7 +26,20 @@
   </details>
 
   {{ with .Params.youtube }}
+  {{ with $.Params.youtube_from }}
+  <!-- scheduled video: the player appears only after this date -->
+  <div class="comic-video" id="comic-video-later" hidden></div>
+  <script>
+    if (Date.now() >= Date.parse({{ . }})) {
+      const box = document.getElementById("comic-video-later"), f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + {{ $.Params.youtube }};
+      f.title = {{ $title }}; f.loading = "lazy"; f.allowFullscreen = true;
+      box.appendChild(f); box.hidden = false;
+    }
+  </script>
+  {{ else }}
   <div class="comic-video"><iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="{{ $title }}" loading="lazy" allowfullscreen></iframe></div>
+  {{ end }}
   {{ end }}
 
   {{ .Content }}

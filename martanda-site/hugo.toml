@@ -2,6 +2,9 @@ baseURL = "https://martandajyotishi.com/"
 languageCode = "en-us"
 title = "Mārtaṇḍa Jyotiṣī"
 
+# Scheduled comics are built early, and stay out of the lists until their date (see baseof.html)
+buildFuture = true
+
 [params]
   tagline = "Classical Jyotiṣa — Parāśara & Jaimini Traditions"
 
