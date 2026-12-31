@@ -1,11 +1,11 @@
 ---
 title: "Twelve Towns on the Sun's Road"
-date: 2026-12-30T06:00:00+05:30
+date: 2026-12-30T05:00:00+05:30
 tags: ["Rāśi", "Zodiac", "Rāśi lords", "Moon sign", "Beginner", "Comic"]
 levels: ["beginner"]
 summary: "Maya says she is a Leo. Mārtaṇḍa asks: your Sun or your Moon? A bus ride through the twelve rāśis, with the symbol, element, nature and ruler of each."
 draft: false
-number: 2
+number: 1
 images_dir: "/images/comics/twelve-towns-on-the-suns-road/"
 pages:
   - "At a bus stop Maya says she is a Leo. Martanda, her Jyotish guide, asks whether she means her Sun or her Moon. In Jyotish, he says, signs are places on a sky road, not labels. The circular road spans 360 degrees and holds twelve equal towns of 30 degrees, called rashis."
@@ -50,4 +50,4 @@ In India, "my rāśi" usually means the sign of the **Moon** at birth. To find i
 
 - [The Twelve Rāśis: A Beginner's Guide](/posts/the-twelve-rasis-a-beginners-guide/)
 - [What Is Vedic Jyotiṣa, and How Is It Different from Western Astrology?](/posts/what-is-vedic-jyotisa-and-how-is-it-different-from-western-astrology/)
-- Comic No. 1: [Your Birth Chart's Secret Landlords](/comics/your-birth-charts-secret-landlords/), on why the lord of a sign matters
+- Comic No. 2: [Your Birth Chart's Secret Landlords](/comics/your-birth-charts-secret-landlords/), on why the lord of a sign matters

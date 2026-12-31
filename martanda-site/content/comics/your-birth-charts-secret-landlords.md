@@ -1,11 +1,11 @@
 ---
 title: "Your Birth Chart's Secret Landlords"
-date: 2026-12-30T05:00:00+05:30
+date: 2026-12-30T06:00:00+05:30
 tags: ["Dispositor", "Pāka", "Rāśi lords", "Ucca", "Nīca", "Mahādaśā", "Comic"]
 levels: ["beginner"]
 summary: "Maya's app says Mars in Capricorn means unstoppable drive, so why do her projects keep stalling? A comic about the dispositor (pāka), the planet that owns the sign another planet sits in."
 draft: false
-number: 1
+number: 2
 images_dir: "/images/comics/your-birth-charts-secret-landlords/"
 pages:
   - "Maya asks Arjun why her projects stall when her app promised that Mars in Capricorn means unstoppable drive. Arjun explains that the app ignored who owns the sign: every sign has a permanent owner, its dispositor or pāka. Mars is ready to work, but its landlord is Saturn."
@@ -45,3 +45,7 @@ Every rāśi has an owner. When a planet sits in a sign it does not own, the lor
 - **Some chains never end.** If two planets sit in each other's signs, the chain goes round in a loop. This is an exchange, *parivartana*, and the two planets work as partners. Mars in Capricorn with Saturn in Aries is one example, and it is read differently from Case A.
 - **The dispositor is one factor, not the verdict.** The houses a planet rules, its aspects, its conjunctions and its navāṃśa all count too.
 - **A debilitated planet has its own rules of rescue.** See [Nīca: Debilitation of Planets in Classical Jyotiṣa](/posts/nica-debilitation-of-planets-in-classical-jyotisa/), and for the opposite case, [Ucca: Exaltation of Planets in Classical Jyotiṣa](/posts/ucca-exaltation-of-planets-in-classical-jyotisa/).
+
+## Read next
+
+- New to the rāśis? Start with Comic No. 1: [Twelve Towns on the Sun's Road](/comics/twelve-towns-on-the-suns-road/)

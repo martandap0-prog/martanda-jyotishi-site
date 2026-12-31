@@ -4,7 +4,7 @@
   <p>{{ .Params.summary }}</p>
 </div>
 <div class="comic-grid">
-{{ range .Pages.ByDate.Reverse }}
+{{ range .Pages.ByParam "number" }}
   <a class="comic-card" href="{{ .RelPermalink }}">
     <img src="{{ printf "%scover.webp" .Params.images_dir | relURL }}" width="1280" height="720" alt="">
     <div>
