@@ -32,6 +32,17 @@
   </a>
 </p>
 
+{{ with (where .Site.RegularPages "Section" "comics").ByDate.Reverse }}
+{{ $c := index . 0 }}
+<div style="max-width:600px; margin:2.5rem auto 0;">
+  <h3 style="text-align:center; color:var(--peacock-dark);">New: Jyotiṣa in Comics</h3>
+  <a class="comic-card" href="{{ $c.RelPermalink }}">
+    <img src="{{ printf "%scover.webp" $c.Params.images_dir | relURL }}" width="1280" height="720" alt="">
+    <div><h2>{{ $c.Title }}</h2><p>{{ $c.Params.summary }}</p></div>
+  </a>
+</div>
+{{ end }}
+
 <div style="text-align:center; margin:2.5rem auto 0; padding:1.5rem; max-width:600px; background:#fff; border:1px solid var(--gold-light); border-radius:6px;">
   <h3 style="margin-top:0; color:var(--peacock-dark);">Want your own chart read?</h3>
   <p>Share your date, time and place of birth and request a personal consultation.</p>

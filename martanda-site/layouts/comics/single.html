@@ -1,0 +1,36 @@
+{{ define "main" }}
+<article class="post comic">
+  <span class="level-chip">Comic {{ with .Params.number }}No. {{ . }}{{ end }}</span>
+  <h1>{{ .Title }}</h1>
+  <div class="meta">{{ .Date.Format "2 January 2006" }}</div>
+  {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+  {{ $dir := .Params.images_dir }}
+  {{ $title := .Title }}
+
+  <div class="comic-pages">
+    {{ range $i, $alt := .Params.pages }}
+    <a href="{{ printf "%spage-%d.webp" $dir (add $i 1) | relURL }}" title="Open this page full size">
+      <img src="{{ printf "%spage-%d.webp" $dir (add $i 1) | relURL }}" width="1800" height="1012" loading="lazy" alt="Page {{ add $i 1 }}. {{ $alt }}">
+    </a>
+    {{ end }}
+  </div>
+  <div class="comic-panels">
+    {{ range $n := seq .Params.phone_panels }}
+    <img src="{{ printf "%spanel-%02d.webp" $dir $n | relURL }}" loading="lazy" alt="{{ $title }}, panel {{ $n }} (the story is written out below)">
+    {{ end }}
+  </div>
+
+  <details class="comic-transcript">
+    <summary>Read the story as text</summary>
+    <ol>{{ range .Params.pages }}<li>{{ . }}</li>{{ end }}</ol>
+  </details>
+
+  {{ with .Params.youtube }}
+  <div class="comic-video"><iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="{{ $title }}" loading="lazy" allowfullscreen></iframe></div>
+  {{ end }}
+
+  {{ .Content }}
+  <p class="consult-note">Illustrated with the help of AI.</p>
+  <p><a href="{{ "/comics/" | relURL }}">← All comics</a></p>
+</article>
+{{ end }}
